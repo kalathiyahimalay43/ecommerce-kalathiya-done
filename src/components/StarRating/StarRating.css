@@ -1,0 +1,30 @@
+.star-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 1px;
+}
+
+.star-filled {
+    color: var(--color-star);
+}
+
+.star-empty {
+    color: var(--color-text-muted);
+}
+
+.review-count {
+    font-size: var(--font-size-sm);
+    color: var(--color-link);
+    cursor: pointer;
+}
+
+.review-count:hover {
+    color: var(--color-link-hover);
+    text-decoration: underline;
+}

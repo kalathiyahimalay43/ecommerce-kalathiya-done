@@ -1,0 +1,126 @@
+/* ═══════════════════════════════════════════════════════════
+   Auth Pages — Login & Signup Shared Styles
+   ═══════════════════════════════════════════════════════════ */
+.auth {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background: var(--color-bg);
+}
+
+.auth__card {
+    width: 100%;
+    max-width: 420px;
+    padding: 36px;
+}
+
+.auth__header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.auth__logo {
+    font-size: var(--font-size-lg);
+    font-weight: 800;
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.auth__logo:hover {
+    text-decoration: none;
+    color: var(--color-accent-dark);
+}
+
+.auth__header h1 {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.auth__header p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.auth__error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: var(--color-error);
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-sm);
+    margin-bottom: 16px;
+}
+
+[data-theme='dark'] .auth__error {
+    background: rgba(204, 12, 57, 0.1);
+    border-color: rgba(204, 12, 57, 0.3);
+}
+
+.auth__input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.auth__input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-text-muted);
+    font-size: 14px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.auth__input {
+    padding-left: 48px !important;
+    padding-right: 42px !important;
+}
+
+.auth__toggle-pw {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    color: var(--color-text-muted);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.auth__submit {
+    width: 100%;
+    padding: 12px;
+    font-size: var(--font-size-base);
+    margin-top: 8px;
+}
+
+.auth__divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    gap: 12px;
+}
+
+.auth__divider::before,
+.auth__divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--color-border);
+}
+
+.auth__divider span {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    white-space: nowrap;
+}
+
+.auth__alt-btn {
+    width: 100%;
+    text-align: center;
+}

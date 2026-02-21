@@ -1,0 +1,61 @@
+.wishlist {
+    padding: 30px 20px;
+}
+
+.wishlist__title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.wishlist__count {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    font-weight: 400;
+}
+
+.wishlist__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.wishlist__empty {
+    padding: 80px 20px;
+}
+
+.wishlist__empty-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.wishlist__empty-icon {
+    font-size: 60px;
+    color: var(--color-text-muted);
+}
+
+.wishlist__empty-content p {
+    color: var(--color-text-secondary);
+}
+
+@media (max-width: 1024px) {
+    .wishlist__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .wishlist__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wishlist__grid {
+        grid-template-columns: 1fr;
+    }
+}
